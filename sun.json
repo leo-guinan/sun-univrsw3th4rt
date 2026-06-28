@@ -1,0 +1,382 @@
+{
+  "id": "sun-univrsw3th4rt",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@univrsw3th4rt Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_b96b427d6f74",
+    "display_name": "univrsw3th4rt",
+    "user_id": "@univrsw3th4rt",
+    "description": "Community Archive-derived proof-of-search sun for @univrsw3th4rt.",
+    "document_count": 40781,
+    "word_count": 527472,
+    "active_days": 814,
+    "emissions": [
+      "Lol",
+      "Don",
+      "Lmao",
+      "Ppl",
+      "Think",
+      "Good"
+    ],
+    "generated_at": "2026-06-28T13:50:01.861281+00:00",
+    "color": "#f59e0b",
+    "mass": 13.176
+  },
+  "planets": [
+    {
+      "id": "planet_dde6ccce34f0",
+      "name": "Lol",
+      "summary": "Archive cluster around lol: 35102 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "lol",
+        "omg",
+        "now",
+        "time",
+        "love"
+      ],
+      "artifacts": [
+        {
+          "id": "art_86e5f2f95641",
+          "title": "Lol receipt from 2024-08-26",
+          "excerpt": "i looked like this in high school but nobody was interested in me so i figured i was ugly 👍🏻 https://t.co/00NXK53ur0 https://t.co/FA8uGofRxN",
+          "source_document_id": "1828137937646793078",
+          "timestamp": "2024-08-26T18:30:24+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1828137937646793078",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: lol, omg, now, time."
+        },
+        {
+          "id": "art_f8ea88c693b2",
+          "title": "Lol receipt from 2023-12-26",
+          "excerpt": "when u reply to a tweet, do u use the bottom reply bar or do u hit the lil reply button that takes u to a new reply screen",
+          "source_document_id": "1739492509406085452",
+          "timestamp": "2023-12-26T03:45:07+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1739492509406085452",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: lol, omg, now, time."
+        },
+        {
+          "id": "art_f9e8bf4c3a2d",
+          "title": "Lol receipt from 2025-08-04",
+          "excerpt": "imagine my surprise when i asked if my swedish boyfriend had ever heard this american classic, only to have him say “that’s a swedish band” https://t.co/mHnJAfoYqG",
+          "source_document_id": "1952322381831127112",
+          "timestamp": "2025-08-04T10:55:02+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1952322381831127112",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: lol, omg, now, time."
+        },
+        {
+          "id": "art_d25468e04066",
+          "title": "Lol receipt from 2024-01-04",
+          "excerpt": "my life improved significantly when i deleted “sorry for the late response” from my vocabulary and simply replied whenever i got around to it, as if no time had passed",
+          "source_document_id": "1742769208423747945",
+          "timestamp": "2024-01-04T04:45:33+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1742769208423747945",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: lol, omg, now, time."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_b2353cca69e5",
+      "proof_score": 1,
+      "mass": 38.66,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_18ff7361705b",
+      "name": "Don",
+      "summary": "Archive cluster around don: 1418 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "don",
+        "think",
+        "want",
+        "ppl",
+        "know"
+      ],
+      "artifacts": [
+        {
+          "id": "art_769c3d0836c3",
+          "title": "Don receipt from 2023-05-15",
+          "excerpt": "nothing was as horrifying for me as the realization that ppl don’t mean what they say",
+          "source_document_id": "1657947399870984192",
+          "timestamp": "2023-05-15T03:13:57+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1657947399870984192",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, think, want, ppl."
+        },
+        {
+          "id": "art_0431518ce609",
+          "title": "Don receipt from 2024-08-26",
+          "excerpt": "nothing to promote other than: don’t let ur high-school-self’s self-concept hold u back! never too late to realize ur a hot ass bitch https://t.co/pw9tn5CO64",
+          "source_document_id": "1828210119928356941",
+          "timestamp": "2024-08-26T23:17:13+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1828210119928356941",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, think, want, ppl."
+        },
+        {
+          "id": "art_65b5ee779673",
+          "title": "Don receipt from 2023-12-08",
+          "excerpt": "anybody ‘round here have experience w therapists telling them they’re “so self-aware already” so they don’t know how to help you? or like had u “graduate” from therapy even tho they didn’t help u actually process anything they just maybe taught u some basic coping skills?",
+          "source_document_id": "1733231542694985804",
+          "timestamp": "2023-12-08T21:06:16+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1733231542694985804",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, think, want, ppl."
+        },
+        {
+          "id": "art_a534f9186e51",
+          "title": "Don receipt from 2024-01-03",
+          "excerpt": "wait fuck to-do lists. anything easy i can do without a to-do list, which means the actual to-do list unavoidably becomes Big Bad Scary List Of Things I’m Avoiding. no wonder to-do lists don’t work",
+          "source_document_id": "1742586251767673273",
+          "timestamp": "2024-01-03T16:38:32+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1742586251767673273",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, think, want, ppl."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_8ff7fe1156b8",
+      "proof_score": 1,
+      "mass": 31.688,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_b87ac4a7e5e9",
+      "name": "Lmao",
+      "summary": "Archive cluster around lmao: 1573 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "lmao",
+        "ppl",
+        "time",
+        "actually",
+        "now"
+      ],
+      "artifacts": [
+        {
+          "id": "art_484350d84a45",
+          "title": "Lmao receipt from 2024-08-26",
+          "excerpt": "anyway a decade later i still look the same lmao https://t.co/YkeuUj49kb",
+          "source_document_id": "1828176799089447248",
+          "timestamp": "2024-08-26T21:04:49+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1828176799089447248",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: lmao, ppl, time, actually."
+        },
+        {
+          "id": "art_cb506a863a64",
+          "title": "Lmao receipt from 2024-08-26",
+          "excerpt": "@13_thirteenn uhhhh maybe right this moment lmao",
+          "source_document_id": "1828138697197527085",
+          "timestamp": "2024-08-26T18:33:25+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1828138697197527085",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: lmao, ppl, time, actually."
+        },
+        {
+          "id": "art_95b22f4065f6",
+          "title": "Lmao receipt from 2023-10-29",
+          "excerpt": "before i started Doing Things in Public i rly had no idea how much space there is for beginners/amateurs/etc. there’s like, infinite space lmao. i just assumed that since u only see hyper-successes, that that’s all there’s opportunities for and that’s not true at all",
+          "source_document_id": "1718433384991477804",
+          "timestamp": "2023-10-29T01:03:40+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1718433384991477804",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: lmao, ppl, time, actually."
+        },
+        {
+          "id": "art_fd445f5e4e7a",
+          "title": "Lmao receipt from 2024-02-16",
+          "excerpt": "@visakanv omg hahahahahaha this is so good\n\ni also love the intro lmao “are you guys hot sluts?” 😭😭😭😭",
+          "source_document_id": "1758383733231714689",
+          "timestamp": "2024-02-16T06:52:05+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1758383733231714689",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: lmao, ppl, time, actually."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_ab42ccffdbfa",
+      "proof_score": 1,
+      "mass": 30.891,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_ac3af2b37b16",
+      "name": "Ppl",
+      "summary": "Archive cluster around ppl: 932 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "ppl",
+        "think",
+        "other",
+        "things",
+        "love"
+      ],
+      "artifacts": [
+        {
+          "id": "art_65af1923da9f",
+          "title": "Ppl receipt from 2024-03-16",
+          "excerpt": "excellent vid. i’ve been very frustrated recently seeing ppl describe nfl athletes as having “dad bods” like…maybe if a PROFESSIONAL ATHLETE has a “dad bod” then that should tell us something about what functional muscle actually looks like???? sculpted ≠ functional https://t.co/yCd9DUmQ54",
+          "source_document_id": "1769055030026350746",
+          "timestamp": "2024-03-16T17:36:01+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1769055030026350746",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: ppl, think, other, things."
+        },
+        {
+          "id": "art_34db847cba4c",
+          "title": "Ppl receipt from 2024-10-25",
+          "excerpt": "“you can just do things” hits different lately bc i’ve finally grokked that the default is nothing happens. like…everything that ever happens happens bc someone chose to make that happen. the world happens bc ppl do things, despite there being the option to do nothing",
+          "source_document_id": "1849879838410113389",
+          "timestamp": "2024-10-25T18:24:57+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1849879838410113389",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: ppl, think, other, things."
+        },
+        {
+          "id": "art_102576cc64f1",
+          "title": "Ppl receipt from 2023-06-10",
+          "excerpt": "idk if this is a cynical take or just an astute observation, but i’ve noticed that pretty early on, like upon first meeting even, ppl will indirectly ~tell you~ exactly how they will treat you, often to an eerily specific degree",
+          "source_document_id": "1667626346166591488",
+          "timestamp": "2023-06-10T20:14:38+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1667626346166591488",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: ppl, think, other, things."
+        },
+        {
+          "id": "art_8f9871e6bfa6",
+          "title": "Ppl receipt from 2024-03-16",
+          "excerpt": "@ashGrayV0id i been sayin!!! i mean i think it’s fine to have whatever look u want but i feel crazy when ppl expect sculpted physiques to be the most functional",
+          "source_document_id": "1769058469259211260",
+          "timestamp": "2024-03-16T17:49:41+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1769058469259211260",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: ppl, think, other, things."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_298e14cb5235",
+      "proof_score": 1,
+      "mass": 30.705,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_fd043fbd3740",
+      "name": "Think",
+      "summary": "Archive cluster around think: 780 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "think",
+        "actually",
+        "way",
+        "rly",
+        "too"
+      ],
+      "artifacts": [
+        {
+          "id": "art_1c519e6a226c",
+          "title": "Think receipt from 2024-11-07",
+          "excerpt": "if i think too hard about it, it *rly* stresses me out how there’s no foolproof way to preserve anything. it’s all just sand slipping thru our fingers https://t.co/DPsRMDozan",
+          "source_document_id": "1854383415618932966",
+          "timestamp": "2024-11-07T04:40:33+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1854383415618932966",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, actually, way, rly."
+        },
+        {
+          "id": "art_70c9fbb24031",
+          "title": "Think receipt from 2024-01-05",
+          "excerpt": "if u think women aren’t horny…skill issue",
+          "source_document_id": "1743084833054589075",
+          "timestamp": "2024-01-05T01:39:43+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1743084833054589075",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, actually, way, rly."
+        },
+        {
+          "id": "art_1c451fe54aad",
+          "title": "Think receipt from 2024-01-05",
+          "excerpt": "anyone else get supremely uncomfortable when someone has a misunderstanding of u? or something u said or did? i think it’s growth that i’m able to move on instead of incessantly correcting, but i’d be lying if i said it didn’t still upset me",
+          "source_document_id": "1743380472187551778",
+          "timestamp": "2024-01-05T21:14:29+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1743380472187551778",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, actually, way, rly."
+        },
+        {
+          "id": "art_94282ccaf599",
+          "title": "Think receipt from 2023-08-14",
+          "excerpt": "one thing i think is sooooo silly and funny and cute and wholesome is that we can help each other sooo much just by talking about how we experience the world. like just humans helping other humans by talking about how they human. i love it!!!!!!",
+          "source_document_id": "1691196031998803969",
+          "timestamp": "2023-08-14T21:12:09+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1691196031998803969",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, actually, way, rly."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_351852d8137a",
+      "proof_score": 1,
+      "mass": 29.649,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_e1921338c6ac",
+      "name": "Good",
+      "summary": "Archive cluster around good: 976 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "good",
+        "feels",
+        "look",
+        "point",
+        "now"
+      ],
+      "artifacts": [
+        {
+          "id": "art_fedc1cc0c2ae",
+          "title": "Good receipt from 2024-01-05",
+          "excerpt": "in order to woo a woman, one must approach with the perfect balance of respectfulness and (respectful) disrespectfulness. lean too far one side and u lose her. unfortunately this balance is different for every woman and i have no advice. good luck",
+          "source_document_id": "1743088609823986118",
+          "timestamp": "2024-01-05T01:54:44+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1743088609823986118",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, feels, look, point."
+        },
+        {
+          "id": "art_498512f85641",
+          "title": "Good receipt from 2023-12-26",
+          "excerpt": "what’s hard about being a girl is every day my perfect snack is something new and sometimes i have to spend a good amount of my mental energy and time decoding what my perfect snack of the day is and then i have to GET my perfect snack it’s honestly a lot",
+          "source_document_id": "1739464193068110263",
+          "timestamp": "2023-12-26T01:52:35+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1739464193068110263",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, feels, look, point."
+        },
+        {
+          "id": "art_b94d58bd8893",
+          "title": "Good receipt from 2024-01-09",
+          "excerpt": "the ideal (hetero) sex goes something like this: 30min of cuddling/light touching, 10min of making out/heavier touching, exactly 3 nipple orgasms for the lady, 15min of penetration (ladygasms thru-out), dude finishes, then 1 more orgasm for the lady for good measure. then a nap",
+          "source_document_id": "1744817359196406070",
+          "timestamp": "2024-01-09T20:24:10+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1744817359196406070",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, feels, look, point."
+        },
+        {
+          "id": "art_2b6aaaaa93b3",
+          "title": "Good receipt from 2023-07-16",
+          "excerpt": "apparently hot take, but this is totally valid. the pandemic was a genuine collective timefuck and caused unfathomable grief and immobilization for tons of individuals. just bc u were able to Use It For Good doesn’t mean others can’t lament what a difficult time it was for them https://t.co/D4er9qcia1",
+          "source_document_id": "1680720382880276482",
+          "timestamp": "2023-07-16T23:25:40+00:00",
+          "url": "https://x.com/univrsw3th4rt/status/1680720382880276482",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, feels, look, point."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_4bd111a72441",
+      "proof_score": 1,
+      "mass": 29.181,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
